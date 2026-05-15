@@ -6,7 +6,6 @@ import { renderPayementSummary } from "./payment-summary.js";
 
    renderPayementSummary();
        renderOrderSummary();
-    addProductList();
 
   export  function renderOrderSummary(productId) {
 
@@ -62,7 +61,6 @@ import { renderPayementSummary } from "./payment-summary.js";
     `;  
    })
     document.querySelector('.wrapper1').innerHTML = cartHtml;    
-     addProductList(productId)      
 
        
 
