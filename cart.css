@@ -1,0 +1,256 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  /* background: url('images/sean-lee-sdBT_ineIeA-unsplash.jpg');*/
+  background-color: black;
+    background-position: center;
+    background-size: cover;
+    font-family: cursive;
+ 
+}
+header {
+    width: 100%;
+    min-width: 300px;
+    height: 65px;
+    background-color:black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header img{
+    height: 60px;
+    width: 175px;
+    margin-left: 10px;
+}
+header a:last-child {
+    color: green;
+    font-size: 1.5rem;
+    text-decoration: none;
+    margin-right: 8px;
+}
+.cost-and-list{ 
+ 
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.list {
+    height: 340px;
+    width: 400px;
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    border: 2px solid green;
+    border-radius: 2rem;background-color: white;
+    animation: fade-in linear forwards;
+    animation-range: entry 40% cover 0%;
+    animation-timeline: view();
+}
+.cost {
+    height: 330px;
+    width: 400px;
+    padding: 1rem;background-color: white;
+    border:2px solid green;
+    border-radius: 2rem;
+    animation: fade-in linear forwards;
+    animation-range: entry 40% cover 0%;
+    animation-timeline: view();
+}
+
+.individual-cost p:last-child {
+    color: green;
+}
+.summary-h2 {
+    display: flex;
+    justify-content: center;
+}
+.cost h2 {
+    margin: 1rem;
+}
+.individual-cost{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+.wrapper1 {
+    
+    min-height: 600px;
+    padding-top: 1rem;
+    gap: 1rem;
+}
+.cart-items {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    max-width: 800px;
+    height: 400px;
+    margin: 0 auto;
+    background-color: white;
+    border: 2px solid green;
+    border-radius: 2rem;
+    margin-bottom: 2rem;
+    animation: fade-in linear forwards;
+    animation-duration: entry 0% cover 40%;
+    animation-timeline: view();
+}
+.cart-items img {
+    width: 200px;
+    height: 200px;
+    margin: 1rem 0 1rem 1rem;
+}
+.selected-date {
+    margin-left: 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+.cart-items button {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: transparent;
+    border: none;
+    width: 60px;
+    height: 40px;
+}
+.selected-date h2 {
+    font-size: 1.75rem;
+    margin: 0.5rem;
+    color: blue;
+}
+.cart-item h2,h3 {
+    margin-left: 1rem;
+}
+.js-cart-numbers{
+    margin-top: 4px;
+    display: flex;
+}
+.js-cart-numbers h3 {
+    margin-top: 4px;
+    color: green;
+}
+.js-cart-numbers h2 {
+    color: blue;
+}
+.order-btn {
+    display: flex;
+    justify-content: center;
+}
+.order-btn button {
+    height: 40px;
+    width: 250px;
+    background-color: green;
+    border: none;
+    border-radius: 2rem;
+}
+.cart-item {
+    display: block;
+    max-width: 525px;
+}
+.order-btn button:hover {
+    cursor: pointer;
+    color: white;
+    background: greenyellow;
+    transform: scale(1.1);
+    transition: all 1s ease-in-out;
+}
+.delivery-options-title{
+    color: green;
+    flex-wrap: nowrap;
+    font-size: 1.5rem;
+}
+.delivery-option{
+    font-size: 1.15rem;
+    margin: 1rem;
+    display: flex;
+    flex-direction: row;
+}
+.delivery-option-input {
+    width: 20px;
+    height: 20px;
+    margin-right: 0.5rem;
+}
+@keyframes fade-in {
+    from {
+        opacity: 0.2;
+    }
+    to{
+        opacity: 1;
+    }
+}
+@media screen and (max-width:799px) {
+    .cost-and-list{ 
+        gap: 1rem;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+    .list {
+    margin-top: 4rem;
+    width: 85%;
+    max-width: 400px;
+    min-width: 350px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid green;
+    border-radius: 2rem;
+    background-color: white;
+}
+.list h2{
+    font-size: 1.5rem;
+}
+.cart-h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+.cart-list{
+    color: black;
+    background-color: aqua;
+}
+.cost {
+    width: 85%;
+    height: 330px;
+    max-width: 400px;
+    min-width: 350px;
+    padding: 1rem;background-color: white;
+    border:2px solid green;
+    border-radius: 2rem;
+}
+.cart-items{
+    width: 95%;
+    height: 380px;
+}
+.cart-item img {
+    height: 100px;
+    width: 100px;
+}
+.cart-items h2{
+    font-size: 1.25rem;
+}
+.delivery-options-title {
+    font-size: 1.25rem;
+}
+.delivery-option {
+    font-size: 12px;
+}
+}

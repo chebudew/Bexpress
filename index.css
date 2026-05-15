@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}html{
+    min-height: 100vh;
+}
+body{
+   font-family: cursive;
+    color: white;
+    background-color: black;
+} nav,.logo{
+    width: 100%;
+    height: 65px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(0, 255, 34);
+    padding: 1rem;
+    margin-right: 3rem;
+}
+.logo img {
+    width: 200px;
+    height: 60px;
+}
+main {
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    margin-left:3rem ;
+    flex-direction: column;
+}
+.main-ctr{
+    width: 100%;
+}
+.main-ctr h1,p,a {
+    animation: fade-in linear forwards;
+    animation-duration: entry 0% cover 10%;
+    animation-timeline: view();
+}
+.ctr-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+    background-color: green;
+    border-radius: 3rem;
+    height: 40px;
+    width: 150px;  
+}
+.ctr-btn a {
+    color: white;
+    text-decoration: none;
+}
+.extra-info{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    min-height: 600px;
+}
+.about {
+    width: 90%;
+    background-color: rgb(0, 255, 34);
+    width: 450px;
+    height: 450px;
+    border-radius: center;        opacity: 0;
+        transform: translatex(-10rem);
+    border-radius: 3rem;animation: from-left linear forwards;
+    animation-timeline: scroll();
+    animation-duration: entry 40% cover 0%; 
+}
+.about h2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+.about p{
+    width: 90%;
+    margin-left: 1rem;
+    color: black;
+}
+.contact {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(0, 255, 34);
+    border-radius: 3rem;
+    height: 425px;
+    width: 400px;        opacity: 0;
+        transform:translatex(10rem);
+    animation: from-right linear forwards;
+    animation-timeline: scroll();
+    animation-duration: entry 0% cover 40%; 
+}
+.contact h2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin:1rem 0 0 0;
+}
+.contact p {
+    text-align: center;
+    color:  black;
+    font-weight: bold;
+}
+.name-input,.email-input,.text-area {
+    width: 100%;
+    display: flex;
+    align-items: center;
+
+    margin: 1rem;
+}
+.name-input label,.email-input label {
+    font-size: 12px;
+    color: black;
+}
+.name-input input,.email-input input {
+    width: 250px;
+    height: 40px;
+    border-radius:1rem ;
+    border: none;
+    color: black;
+    padding-left: 1rem;
+    background: transparent;
+    border: 1px solid white;
+}
+.name-input input::placeholder, .email-input::placeholder {
+    padding-left: 1rem;
+}
+.text-area label {
+    color: black;
+}
+.text-area textarea {
+    resize: none;
+    width: 250px;
+    height: 120px;
+    padding: 1rem;
+    background-color: transparent;
+    border: 1px solid white;
+}
+.contact-btn{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.contact-btn button{
+    margin: 0 auto;
+    width: 300px;
+    color: white;
+    background-color: black;
+    height: 50px;
+    border: none;
+    border-radius: 2rem;
+    opacity: 0.75;
+}
+.contact-btn button:hover {
+    opacity: 1;
+    transform: scale(1.1);
+    transition: all 1s ease-in-out;
+    border: white ;
+
+}
+@keyframes from-right {
+    
+    to {
+        opacity: 1;
+        transform:  translatex(0);
+    }
+}
+@keyframes from-left {
+   
+    to {
+        opacity: 1;
+        transform:translatex(0);
+    }
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 1;
+    }
+    to{
+        opacity: 0.2;
+    }
+}
+@media screen and (max-width:884px) {
+main {
+    height: 820px;
+}
+    .extra-info{
+        margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 600px;
+    width: 100%;
+}
+.about {
+    margin-bottom: 3rem;
+}
+nav a {
+    margin-right: 0.5rem;
+    font-size: 10px;
+}
+/*.logo{
+    background:url('images/phone-logo.png')
+}*/
+.logo img {
+    margin-left: 5px;
+    width: 90px;
+    height: 50px;
+}
+.contact {
+    margin-bottom: 5rem;
+}
+.about {
+    width: 350px;
+    height: 300px;
+}
+.contact {
+    width: 350px;
+    height: 400px;
+}
+.text-area textarea {
+    width: 200px;
+    height: 85px;
+}
+}
